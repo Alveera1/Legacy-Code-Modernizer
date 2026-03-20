@@ -60,12 +60,11 @@ An AI-powered tool that cleans, optimizes, and modernizes legacy code while pres
 
 ## 📁 Project Structure
 
-├── llm_converter.py # AI-based code cleaning logic
-├── modernizer.py # (Optional) basic preprocessing logic
-├── optimizer.py # API-based optimization (optional)
-├── streamlit_app.py # Streamlit UI
-├── test.py # Testing file
-
+├── llm_converter.py 
+├── modernizer.py
+├── optimizer.py 
+├── streamlit_app.py 
+├── test.py 
 
 ---
 
